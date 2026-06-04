@@ -1,0 +1,15 @@
+[project]
+name = "pageindex-backend"
+version = "0.1.0"
+description = "FastAPI backend for PageIndex document upload and chat"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.136.3",
+    "litellm>=1.87.0",
+    "openai>=2.41.0",
+    "PyPDF2>=3.0.1",
+    "pymupdf>=1.27.2.3",
+    "python-dotenv>=1.2.2",
+    "pyyaml>=6.0.3",
+]
